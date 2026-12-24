@@ -37,6 +37,22 @@
 
 如果需要配合 Clash / Mihomo 进行高级的分流操作，可以参见： [高级使用方式](docs/ADVANCED_USAGE.md)
 
+### Windows 11 ARM64 安装包（本 fork 附加）
+
+本 fork 在 `v1.9.1` 的基础上增加了 Windows ARM64 安装器。可在本 fork 的
+[Releases](https://github.com/yeweimei/EZ4Connect/releases) 下载
+`EZ4Connect-v1.9.1-windows-arm64-setup.exe`，或从
+[Windows ARM64 installer workflow](https://github.com/yeweimei/EZ4Connect/actions/workflows/windows-arm64-installer.yml)
+下载构建产物。
+
+安装包中的 `EZ4Connect.exe`、Qt 运行库、`zju-connect.exe` 和 `wintun.dll` 均为原生 ARM64。
+Inno Setup 目前只支持 x86 / x64 安装器引导程序，因此 **setup.exe 的引导程序是 x64**，在
+Windows 11 ARM64 上依靠系统 x64 模拟运行；它不会把安装后的应用变成 x64。
+
+安装器会把应用安装到 `Program Files\EZ4Connect`，创建开始菜单快捷方式（桌面快捷方式可选），
+并附带 Microsoft Visual C++ 2015–2022 ARM64 运行库。该构建没有商业代码签名。
+构建方式、架构检查与已知边界见 [installer/README.md](installer/README.md)。
+
 ## 路线图
 
 如有更多好的建议，可以在 Issue 中或是 OSA 群里提出！
