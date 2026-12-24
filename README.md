@@ -51,7 +51,8 @@ Windows 11 ARM64 上依靠系统 x64 模拟运行；它不会把安装后的应�
 
 安装器会把应用安装到 `Program Files\EZ4Connect`，创建开始菜单快捷方式（桌面快捷方式可选），
 并附带 Microsoft Visual C++ 2015–2022 ARM64 运行库。该构建没有商业代码签名。
-构建方式、架构检查与已知边界见 [installer/README.md](installer/README.md)。
+构建方式、架构检查与已知边界见 [installer/README.md](installer/README.md)，这次源码构建的
+哈希、运行号和装机结果见 [构建记录](docs/ARM64_SETUP_BUILD.md)。
 
 ## 路线图
 
